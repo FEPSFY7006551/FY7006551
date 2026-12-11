@@ -46,8 +46,8 @@
   <table>
     <tr><td><a href="#Abstract">Abstract</a></td></tr>   
   <tr><td><a href="#Introduction">Introduction</a></td></tr>
-    <tr><td><a href="#production">Bioreacters And  Antibody Production</a></td></tr>
-     <tr><td><a href="#FluidDynamics">Fluid Dynamics and mixing</a></td>td></tr>
+    <tr><td><a href="#Production">Bioreacters And  Antibody Production</a></td></tr>
+     <tr><td><a href="#FluidDynamics">Fluid Dynamics and mixing</a></td>t</tr>
     <tr><td><a href="#ShearStress">Mechanical Shear Stress</a></td></tr>
  
     <tr><td><a href="#Discussion">Discussion</a></td></tr>
@@ -73,7 +73,7 @@ Manufacturers face several challenges when increasing production on a larger sca
     <hr>
     <div id="Analysis_InText">
 
-    <h3 id="Production">Bioreacters and Antibody Production</h3>
+    <h3 id="Production">Bioreactors and Antibody Production</h3>
     <p>Bioreactors are large vessels used to grow cells and produce monoclonal antibodies under controlled conditions. A commonly used type is the stirred-tank bioreactor, which uses an impeller to mix the contents and help distribute nutrients and oxygen throughout the liquid. The manufacturing process usually involves three main stages: cell expansion, production and harvesting. During cell expansion, the cells are grown in smaller vessels before being transferred into the main bioreactor. During production, conditions such as temperature, pH and dissolved oxygen need to be monitored to support cell growth and antibody production (Li et al., 2010). Once enough antibodies have been produced, the cell culture is harvested and the antibody-containing liquid is sent for further purification. As the size of the bioreactor increases, it becomes harder to maintain the same conditions throughout the vessel. This is because mixing, oxygen transfer and agitation can behave differently in larger systems (Lemire et al., 2026). </p>
     
       <hr>
@@ -185,7 +185,7 @@ Manufacturers face several challenges when increasing production on a larger sca
         alert("Last modified time has been successfully verified from GitHub API.");
     }
     // Initial load to display the time on page load
-    window.onload = getLastUpdatedTime;
+   window.addEventListener("load", getLastUpdatedTime);
 </script>
 
 
@@ -217,7 +217,7 @@ Manufacturers face several challenges when increasing production on a larger sca
     document.getElementById("totalWordCount").innerText = `Total word count: ${totalWordCount}`;
   }
   // Run the function for specific sections and display total count when the page loads
-  window.onload = displayTotalWordCount;
+ window.addEventListener("load", displayTotalWordCount);
 </script>
       
       
